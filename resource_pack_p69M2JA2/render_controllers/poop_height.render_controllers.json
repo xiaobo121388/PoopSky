@@ -1,0 +1,20 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.poop_height": {
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": ["Texture.default"],
+            "arrays": {
+                "geometries": {
+                    "Array.geo": ["Geometry.default", "Geometry.height2", "Geometry.height3",
+                    "Geometry.height4", "Geometry.height5","geometry.height6", "Geometry.height7"]
+                }
+            },
+            "geometry": "Array.geo[variable.height]"
+        }
+    }
+}

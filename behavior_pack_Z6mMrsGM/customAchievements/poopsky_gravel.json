@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_gravel",
+	"parent_node":"poopsky_poop_spall",
+	"title": "碎石机",
+	"unfinished_icon": "textures/ui/gravel",
+	"finished_icon": "textures/ui/gravel",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:gravel"
+
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成出一个砂砾",
+	"is_hidden":false,
+	"finish_tip":true
+}

@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop",
+	"title": "空中厕所（更多功能请等待后续更新）",
+	"unfinished_icon": "textures/items/poop",
+	"finished_icon": "textures/items/poop",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:poop"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a屎！",
+	"window_background":"textures/blocks/poop_block",
+	"is_hidden":false,
+	"finish_tip":true
+}

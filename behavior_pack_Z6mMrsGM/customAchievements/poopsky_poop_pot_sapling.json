@@ -1,0 +1,13 @@
+{
+	"node_ID": "poopsky_poop_pot_sapling",
+	"parent_node":"poopsky_poop_pot",
+	"title": "园艺大师",
+	"unfinished_icon": "textures/blocks/sapling_jungle",
+	"finished_icon": "textures/blocks/sapling_jungle",
+	"use_default_icon_background": true,
+	"goal_number": 8,
+
+	"node_description":"§a从粪桶获取所有树苗",
+	"is_hidden":false,
+	"finish_tip":true
+}

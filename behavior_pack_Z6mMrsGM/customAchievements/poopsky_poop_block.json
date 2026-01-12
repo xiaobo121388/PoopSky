@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_block",
+	"parent_node":"poopsky_poop",
+	"title": "想致富，先拉屎！",
+	"unfinished_icon": "textures/ui/poop_block",
+	"finished_icon": "textures/ui/poop_block",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:poop_block"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成粪便块",
+	"is_hidden":false,
+	"finish_tip":true
+}

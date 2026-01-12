@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_villager_iron",
+	"parent_node":"poopsky_villager",
+	"title": "钢筋铁骨",
+	"unfinished_icon": "textures/items/iron_ingot",
+	"finished_icon": "textures/items/iron_ingot",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:iron_ingot"
+			}
+	},
+	"goal_number":64,
+	"node_description":"§a通过刷铁机获得整组的铁锭",
+	"is_hidden":false,
+	"finish_tip":true
+}

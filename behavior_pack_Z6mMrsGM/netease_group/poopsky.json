@@ -1,0 +1,63 @@
+{
+    "groups":[
+        {
+            "group_name":"itemGroup.name.poopsky.toilet", //分组名称，注：如需加入到原版分组之后，需填写固定的group_name，下方会列出所有原版group的名称，自定义物品的json中category必须和原版分组的category一致，例如需要将自定义物品放入羊毛分组之后，那么自定义物品的category字段必须为："Nature"
+            "icon" : "poopsky:toilet_oak", //分组的图标，填写自定义物品的identifier,注：如果group_name为原版group，则icon字段无法生效
+            "list":[ //分组所包含自定义物品的identifier，如果group_name为原版group，自定义物品会加入到原版物品之后，自定义物品的顺序按list中数组序排列
+                "poopsky:toilet_oak",
+                "poopsky:toilet_acacia",
+                "poopsky:toilet_bamboo",
+                "poopsky:toilet_big_oak",
+                "poopsky:toilet_birch",
+                "poopsky:toilet_cherry",
+                "poopsky:toilet_crimson",
+                "poopsky:toilet_jungle",
+                "poopsky:toilet_mangrove",
+                "poopsky:toilet_spruce",
+                "poopsky:toilet_warped",
+                "poopsky:toilet_stone",
+                "poopsky:toilet_cobblestone",
+                "poopsky:toilet_smooth_stone",
+                "poopsky:toilet_stonebrick",
+                "poopsky:toilet_stonebrick_mossy",
+                "poopsky:toilet_cobblestone_mossy",
+                "poopsky:toilet_black",
+                "poopsky:toilet_blue",
+                "poopsky:toilet_brown",
+                "poopsky:toilet_cyan",
+                "poopsky:toilet_gray",
+                "poopsky:toilet_green",
+                "poopsky:toilet_light_blue",
+                "poopsky:toilet_lime",
+                "poopsky:toilet_magenta",
+                "poopsky:toilet_orange",
+                "poopsky:toilet_pink",
+                "poopsky:toilet_black_lava",
+                "poopsky:toilet_blue_lava",
+                "poopsky:toilet_brown_lava",
+                "poopsky:toilet_cyan_lava",
+                "poopsky:toilet_gray_lava",
+                "poopsky:toilet_green_lava",
+                "poopsky:toilet_light_blue_lava",
+                "poopsky:toilet_lime_lava",
+                "poopsky:toilet_magenta_lava",
+                "poopsky:toilet_orange_lava",
+                "poopsky:toilet_pink_lava",
+                "poopsky:toilet_color_lava",
+                "poopsky:toilet_color",
+                "poopsky:toilet_red",
+                "poopsky:toilet_yellow",
+                "poopsky:toilet_silver",
+                "poopsky:toilet_purple",
+                "poopsky:toilet_white",
+                "poopsky:toilet_red_lava",
+                "poopsky:toilet_yellow_lava",
+                "poopsky:toilet_silver_lava",
+                "poopsky:toilet_purple_lava",
+                "poopsky:toilet_white_lava"
+                
+
+            ]
+        }
+    ]
+}

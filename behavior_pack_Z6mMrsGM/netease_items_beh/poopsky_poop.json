@@ -1,0 +1,46 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:food": {
+                "can_always_eat": true,
+                "effects": [
+                    {
+                        "amplifier": 0,
+                        "chance": 0.1,
+                        "duration": 1,
+                        "name": "blindness"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 0.1,
+                        "duration": 5,
+                        "name": "poison"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 0.5,
+                        "duration": 15,
+                        "name": "nausea"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 0.5,
+                        "duration": 15,
+                        "name": "hunger"
+                    }
+                ],
+                "nutrition": 2
+            },
+            "netease:fuel": {
+                "duration": 10
+            },
+            "minecraft:max_stack_size": 64,
+            "minecraft:use_duration": 32.0
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop"
+        }
+    }
+}

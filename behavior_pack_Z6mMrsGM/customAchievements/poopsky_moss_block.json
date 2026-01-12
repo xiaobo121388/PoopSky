@@ -1,0 +1,20 @@
+{
+	"node_ID": "poopsky_moss_block",
+	"parent_node":"poopsky_poop_pot_water",
+	"title": "藓为人知",
+	"unfinished_icon": "textures/ui/moss_block",
+	"finished_icon": "textures/ui/moss_block",
+	"use_default_icon_background": true,
+	"node_description":"§a使用水瓶右键粪便块以获取苔藓块",
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:moss_block"
+
+
+			}
+	},
+	"goal_number":1,
+	"is_hidden":false,
+	"finish_tip":true
+}

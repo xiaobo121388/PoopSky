@@ -1,0 +1,85 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "poopsky:toilet_plug",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false,
+			"scripts": {
+				"animate": ["mechanic", "mechanic2"]
+			},
+			"animations": {
+				"mechanic": "controller.animation.mechanic",
+				"mechanic2": "controller.animation.mechanic2"
+			}
+		},
+		"components": {
+			"minecraft:is_stackable": {},
+			"minecraft:push_through":{
+				"value": 1
+			},
+			"minecraft:damage_sensor": {
+				"triggers": {
+					"cause": "fall",
+					"deals_damage": false
+				}
+			},
+			"minecraft:knockback_resistance": {
+				"value": 1.0
+			},
+			"minecraft:movement": {
+				"value": 0.25
+			},
+			"minecraft:underwater_movement": {
+				"value": 5
+			},
+			//This component is important, without it the boat will sink
+			"minecraft:navigation.walk": {
+				"can_sink": false
+			},
+			"minecraft:movement.generic": {},
+			"minecraft:input_ground_controlled": {},
+			"minecraft:behavior.controlled_by_player": {},
+			"minecraft:rideable": {
+				"seat_count": 1,
+				"crouching_skip_interact": true,
+				"family_types": [
+					"player"
+				],
+				"interact_text": "action.interact.sky",
+				"seats": {
+					"position": [0.0, 0, 0]
+				}
+			},
+			"minecraft:scale": {
+				"value": 1.0
+			},
+			"minecraft:collision_box": {
+				"width": 1,
+				"height": 0.3
+			},
+			"minecraft:health": {
+				"value": 5,
+				"max": 5
+			},
+			"minecraft:jump.static": {},
+			"minecraft:fire_immune": true,
+			"minecraft:floats_in_liquid": {},
+			"minecraft:behavior.float": {},
+			"minecraft:breathable": {
+				"breathesAir": true,
+				"breathesWater": false
+			},
+			"minecraft:leashable": {
+				"soft_distance": 4.0,
+				"hard_distance": 6.0,
+				"max_distance": 10.0
+			},
+			"minecraft:balloonable": {},
+			"minecraft:nameable": {},
+			"minecraft:physics": {},
+			"minecraft:persistent": {}
+		}
+	}
+}

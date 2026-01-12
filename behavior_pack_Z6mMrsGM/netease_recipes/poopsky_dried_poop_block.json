@@ -1,0 +1,25 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "poopsky:dried_poop_block"
+        },
+        "input": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:poop_block"
+        },
+        "output": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:dried_poop_block"
+        },
+        "tags": [
+            "blast_furnace",
+            "furnace"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

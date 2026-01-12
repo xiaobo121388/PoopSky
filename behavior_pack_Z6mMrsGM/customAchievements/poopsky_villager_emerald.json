@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_villager_emerald",
+	"parent_node":"poopsky_villager",
+	"title": "第一桶金！",
+	"unfinished_icon": "textures/items/emerald",
+	"finished_icon": "textures/items/emerald",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:emerald"
+			}
+	},
+	"goal_number":64,
+	"node_description":"§a通过交易取得绿宝石",
+	"is_hidden":false,
+	"finish_tip":true
+}

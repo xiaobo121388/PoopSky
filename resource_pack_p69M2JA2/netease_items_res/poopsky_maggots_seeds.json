@@ -1,0 +1,11 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "poopsky:maggots_seeds"
+        },
+        "description": {
+            "identifier": "poopsky:maggots_seeds"
+        }
+    }
+}

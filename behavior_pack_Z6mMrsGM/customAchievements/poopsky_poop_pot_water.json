@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_poop_pot_water",
+	"parent_node":"poopsky_poop_pot",
+	"title": "生命之源",
+	"unfinished_icon": "textures/items/bucket_water",
+	"finished_icon": "textures/items/bucket_water",
+	"use_default_icon_background": true,
+	"node_description":"§a从粪桶中接取第一桶水",
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:water_bucket"
+
+			}
+	},
+	"goal_number":1,
+	"is_hidden":false,
+	"finish_tip":true
+}

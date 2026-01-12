@@ -1,0 +1,13 @@
+{
+	"node_ID": "poopsky_villager_hero",
+	"parent_node":"poopsky_villager",
+	"title": "村庄英雄！",
+	"unfinished_icon": "textures/items/egg_villager",
+	"finished_icon": "textures/items/egg_villager",
+	"use_default_icon_background": true,
+	"node_description":"§a拯救村子，然后成为英雄",
+	"goal_number": 1,
+
+	"is_hidden":false,
+	"finish_tip":true
+}

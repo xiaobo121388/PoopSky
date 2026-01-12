@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:poop_bread"
+        },
+        "key": {
+            "B": {
+                "data": 0,
+                "item": "poopsky:maggots_seeds"
+            },
+            "C": {
+                "data": 0,
+                "item": "poopsky:poop"
+            }
+        },
+        "pattern": [
+            "CBC"
+        ],
+        "result": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:poop_bread"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

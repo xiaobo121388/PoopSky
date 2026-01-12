@@ -1,0 +1,29 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:poop_block"
+        },
+        "key": {
+            "D": {
+                "data": 0,
+                "item": "poopsky:poop"
+            }
+        },
+        "pattern": [
+            "DD",
+            "DD"
+        ],
+        "result": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:poop_block"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

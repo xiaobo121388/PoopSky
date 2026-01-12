@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "sound_definitions": {
+    "poop1": {
+      "max_distance": 10,
+      "min_distance": 3,
+      "sounds": [
+        {
+          "name": "sounds/music/game/records/fart_1"
+        }
+      ]
+    },
+    "poop2": {
+      "max_distance": 10,
+      "min_distance": 3,
+      "sounds": [
+        {
+          "name": "sounds/music/game/records/fart_2"
+        }
+      ]
+    },
+    "elytra.loop": {
+      "__use_legacy_max_distance": "true",
+      "category": "player",
+      "max_distance": 10,
+      "min_distance": 5.0,
+      "sounds": [
+        {
+          "name": "sounds/elytra/elytra_loop",
+          "stream": true
+        }
+      ]
+    }
+  }
+}

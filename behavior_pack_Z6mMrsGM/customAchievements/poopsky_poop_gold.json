@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_gold",
+	"parent_node":"poopsky_poop_sapling",
+	"title": "点屎成金",
+	"unfinished_icon": "textures/items/gold_nugget",
+	"finished_icon": "textures/items/gold_nugget",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:gold_nugget"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从含金的粪便树叶中获得金粒",
+	"is_hidden":false,
+	"finish_tip":true
+}

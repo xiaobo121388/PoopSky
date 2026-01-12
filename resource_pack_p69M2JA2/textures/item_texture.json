@@ -1,0 +1,42 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_data": {
+        "poopsky:baked_maggots": {
+            "textures": "textures/items/baked_maggots"
+        },
+        "poopsky:dragon_breath_chili": {
+            "textures": "textures/items/dragon_breath_chili"
+        },
+        "poopsky:maggots_seeds": {
+            "textures": "textures/items/maggots_seeds"
+        },
+        "poopsky:poop": {
+            "textures": "textures/items/poop"
+        },
+        "poopsky:poop_ball": {
+            "textures": "textures/items/poop_ball"
+        },
+        "poopsky:poop_bread": {
+            "textures": "textures/items/poop_bread"
+        },
+        "poopsky:poop_cake": {
+            "textures": "textures/items/poop_cake"
+        },
+        "poopsky:poop_soup": {
+            "textures": "textures/items/poop_soup"
+        },
+        "poopsky:spall": {
+            "textures": "textures/items/spall"
+        },
+        "poopsky:toilet_linker": {
+            "textures": "textures/items/toilet_linker"
+        },
+        "poopsky:toilet_plug": {
+            "textures": "textures/items/toilet_plug"
+        },
+        "poopsky:urine_bottle": {
+            "textures": "textures/items/urine_bottle"
+        }
+    },
+    "texture_name": "atlas.items"
+}

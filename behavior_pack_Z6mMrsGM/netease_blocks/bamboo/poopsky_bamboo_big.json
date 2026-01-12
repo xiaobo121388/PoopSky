@@ -1,0 +1,50 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {"netease:solid": {
+                "value": false
+            },
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "netease:render_layer": {
+                "value": "alpha"
+            },
+            "netease:random_tick": {
+                "enable": true,
+                "tick_to_script": true
+            },
+            "minecraft:destroy_time":{
+                "value": 1.0
+            },
+            "netease:redstone_property":{
+                "value": "break_on_push"
+            },
+            "netease:aabb":{
+                "collision":{
+                    "min":[0.40625,0,0.40625],
+                    "max":[0.59375,1,0.59375]
+                },
+                "clip":{
+                    "min":[0.40625,0,0.40625],
+                    "max":[0.59375,1,0.59375]
+                }
+
+            },
+            "netease:may_place_on":{
+                "block":["poopsky:bamboo_small_leave","poopsky:bamboo_bamboo_stem","poopsky:bamboo_leave","poopsky:bamboo_sapling","poopsky:poop_block","poopsky:poop_block_2","poopsky:poop_block_3"]
+            },
+            "netease:tier":{
+                "digger":"hatchet"
+
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/bamboo_poop.json"
+            }
+        },
+        "description": {
+            "category": "none",
+            "identifier": "poopsky:bamboo_leave"
+        }
+    }
+}

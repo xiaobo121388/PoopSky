@@ -1,0 +1,68 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.toilet_plug.smoke": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"flying": "query.has_rider && query.is_moving && !q.is_on_ground"
+						},
+						{
+							"on_ground": "query.has_rider && query.is_moving && q.is_on_ground"
+						}
+					]
+				},
+				"flying": {
+					"particle_effects": [
+						{
+							"effect": "smoke",
+							"locator": "bone2"
+						}
+					],
+					"transitions": [
+						{
+							"default": "1.0"
+						}
+					]
+				},
+				"on_ground": {
+					"particle_effects": [
+						{
+							"effect": "smoke",
+							"locator": "bone2"
+						}
+					],
+					"transitions": [
+						{
+							"default": "1.0"
+						}
+					]
+				}
+			}
+		},
+		"controller.animation.toilet_plug.float": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"smoke": "!query.has_rider"
+						}
+					]
+				},
+				"smoke": {
+					"animations": [
+						"float"
+					],
+					"transitions": [
+						{
+							"default": "query.has_rider"
+						}
+					]
+				}
+			}
+		}
+	}
+}

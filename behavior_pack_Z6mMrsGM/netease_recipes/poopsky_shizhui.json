@@ -1,0 +1,30 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:shizhui"
+        },
+        "key": {
+            "C": {
+                "data": 0,
+                "item": "poopsky:spall"
+            }
+        },
+        "pattern": [
+            "C",
+            "C",
+            "C"
+        ],
+        "result": {
+            "count": 1,
+            "data": 8,
+            "item": "minecraft:pointed_dripstone"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

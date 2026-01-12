@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_iron_pot",
+	"parent_node":"poopsky_poop_iron",
+	"title": "“无用的铁盆”",
+	"unfinished_icon": "textures/items/cauldron",
+	"finished_icon": "textures/items/cauldron",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:cauldron"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成一个炼药锅以接取雨水，你也可以使用尿瓶喂鸡获取水瓶，使用空瓶右击厕所获取尿瓶",
+	"is_hidden":false,
+	"finish_tip":true
+}

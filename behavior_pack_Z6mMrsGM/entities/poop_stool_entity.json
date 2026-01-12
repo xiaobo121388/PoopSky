@@ -1,0 +1,43 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "poopsky:poop_stool_entity",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {},
+        "components": {
+            "minecraft:collision_box": {
+                "width": 0.4,
+                "height": 0.6
+            },
+            "minecraft:rideable": {
+                "seat_count": 1,
+                "pull_in_entities": false,
+                "seats": [
+                  {
+                    "position": [ 0.0, 0.0, 0.0 ],
+                    "min_rider_count": 0,
+                    "max_rider_count": 1,
+                    "rotate_rider_by": -180
+                  }
+                ]
+              },
+              "minecraft:damage_sensor": {
+                "triggers": {
+                    "cause": "all",
+                    "deals_damage": false
+                }
+            },
+            "minecraft:persistent": {
+            },
+            "minecraft:pushable":{
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            }
+        },
+        "events": {}
+    }
+}

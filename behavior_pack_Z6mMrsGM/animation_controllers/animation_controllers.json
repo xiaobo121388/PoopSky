@@ -1,0 +1,82 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+      "controller.animation.mechanic2": {
+        "states": {
+          "default": {
+            "transitions": [
+              {
+                "flying": "query.has_rider && query.is_moving && !q.is_on_ground"
+              },
+              {
+                "on_ground": "query.has_rider && query.is_moving && q.is_on_ground"
+              }
+
+            ]
+          },
+          "flying": {
+            "transitions": [
+              {
+                "default": "1.0"
+              }
+            ],
+            "on_entry": [
+              "/execute @p[rx=-36,rxm=-72] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 3 true",
+              "/execute @p[rx=-18,rxm=-36] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 5 true",
+              "/execute @p[rx=20,rxm=-18] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 0 true",
+              "/execute @p[rx=45,rxm=20] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s slow_falling 1 3 true",
+              "/execute @p[rx=75,rxm=45] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s slow_falling 1 2 true",
+              "/effect @s speed 1 15 true"
+            ]
+          },
+          "on_ground": {
+            "transitions": [
+              {
+                "default": "1.0"
+              }
+            ],
+            "on_entry": [
+              "/execute @p[rx=-36,rxm=-72] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 3 true",
+              "/execute @p[rx=-18,rxm=-36] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 5 true",
+              "/execute @p[rx=20,rxm=-18] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s levitation 1 0 true",
+              "/execute @p[rx=45,rxm=20] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s slow_falling 1 3 true",
+              "/execute @p[rx=75,rxm=45] ~ ~ ~ execute @e[tag=flying,type=poopsky:toilet_plug,c=1,r=1] ~ ~ ~ effect @s slow_falling 1 2 true"
+            ]
+          }
+        }
+      },
+      "controller.animation.mechanic": {
+        "states": {
+          "default": {
+            "transitions": [
+              {
+                "working": "query.has_rider"
+              },
+              {
+                "remove": "!query.has_rider"
+              }
+            ]
+          },
+          "remove": {
+            "transitions": [
+              {
+                "default": "1.0"
+              }
+            ],
+            "on_entry": ["/execute @s ~ ~ ~ tag @s remove flying"]
+          },
+          "working": {
+            "transitions": [
+              {
+                "default": "1.0"
+              }
+            ],
+            "on_entry": [
+              "/execute @s ~ ~ ~ tag @s add flying"
+            ]
+          }
+          }
+        }
+    }
+  }
+  

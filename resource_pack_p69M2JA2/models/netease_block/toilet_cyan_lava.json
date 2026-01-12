@@ -1,0 +1,437 @@
+{
+    "format_version": "1.13.0",
+    "netease:block_geometry": {
+        "bones": [
+            {
+                "cubes": [
+                    {
+                        "origin": [
+                            -11,
+                            12,
+                            1
+                        ],
+                        "pivot": [
+                            -5,
+                            12,
+                            1
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            6,
+                            2,
+                            14
+                        ],
+                        "uv": {
+                            "up": {
+                                "texture": 0,
+                                "uv": [
+                                    16,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -16,
+                                    -16
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -5,
+                            0,
+                            0
+                        ],
+                        "pivot": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            5,
+                            16,
+                            16
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "east": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    16,
+                                    16
+                                ]
+                            },
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -5,
+                                    -16
+                                ]
+                            },
+                            "west": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    16,
+                                    16
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -16,
+                            0,
+                            0
+                        ],
+                        "pivot": [
+                            -11,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            5,
+                            16,
+                            16
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "east": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    16,
+                                    16
+                                ]
+                            },
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    0
+                                ],
+                                "uv_size": [
+                                    5,
+                                    16
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    16,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -5,
+                                    -16
+                                ]
+                            },
+                            "west": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    16,
+                                    16
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -11,
+                            12,
+                            15
+                        ],
+                        "pivot": [
+                            -5,
+                            12,
+                            15
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            6,
+                            4,
+                            1
+                        ],
+                        "uv": {
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    0
+                                ],
+                                "uv_size": [
+                                    6,
+                                    4
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    0
+                                ],
+                                "uv_size": [
+                                    6,
+                                    4
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -6,
+                                    -1
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -11,
+                            12,
+                            0
+                        ],
+                        "pivot": [
+                            -5,
+                            12,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            6,
+                            4,
+                            1
+                        ],
+                        "uv": {
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    0
+                                ],
+                                "uv_size": [
+                                    6,
+                                    4
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    0
+                                ],
+                                "uv_size": [
+                                    6,
+                                    4
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    1
+                                ],
+                                "uv_size": [
+                                    -6,
+                                    -1
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -11,
+                            0,
+                            0
+                        ],
+                        "pivot": [
+                            -5,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            6,
+                            12,
+                            16
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    0
+                                ],
+                                "uv_size": [
+                                    6,
+                                    16
+                                ]
+                            },
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    4
+                                ],
+                                "uv_size": [
+                                    6,
+                                    12
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    5,
+                                    4
+                                ],
+                                "uv_size": [
+                                    6,
+                                    12
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    11,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -6,
+                                    -16
+                                ]
+                            }
+                        }
+                    }
+                ],
+                "name": "toilet",
+                "pivot": [
+                    -11,
+                    0,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "description": {
+            "identifier": "poopsky:toilet_cyan_lava",
+            "textures": [
+                "poopsky:poop_liquid_lava",
+                "poopsky:toilet_cyan"
+            ],
+            "textures_descriptions": [
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                }
+            ],
+            "use_ao": true
+        }
+    }
+}

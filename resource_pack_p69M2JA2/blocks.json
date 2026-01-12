@@ -1,0 +1,407 @@
+{
+    "format_version": [
+        1,
+        1,
+        0
+    ],
+    "poopsky:bamboo_bamboo_stem": {
+        "netease_model": "poopsky:bamboo_stem",
+        "sound": "bamboo"
+    },
+    "poopsky:bamboo_leave": {
+        "netease_model": "poopsky:bamboo_stem_leaf",
+        "sound": "bamboo"
+    },
+    "poopsky:bamboo_sapling": {
+        "netease_model": "poopsky:bamboo_sapling",
+        "sound": "bamboo"
+    },
+    "poopsky:bamboo_small_leave": {
+        "netease_model": "poopsky:bamboo_stem_small_leaf",
+        "sound": "bamboo"
+    },
+    "poopsky:compooper0": {
+        "netease_model": "poopsky:compooper4",
+        "sound": "metal"
+    },
+    "poopsky:compooper1": {
+        "netease_model": "poopsky:compooper1",
+        "sound": "metal"
+    },
+    "poopsky:compooper1_liqud": {
+        "netease_model": "poopsky:compooper1_liqud",
+        "sound": "metal"
+    },
+    "poopsky:compooper2": {
+        "netease_model": "poopsky:compooper2",
+        "sound": "metal"
+    },
+    "poopsky:compooper2_liqud": {
+        "netease_model": "poopsky:compooper2_liqud",
+        "sound": "metal"
+    },
+    "poopsky:compooper3": {
+        "netease_model": "poopsky:compooper3",
+        "sound": "metal"
+    },
+    "poopsky:compooper3_liqud": {
+        "netease_model": "poopsky:compooper3_liqud",
+        "sound": "metal"
+    },
+    "poopsky:compooper4": {
+        "netease_model": "poopsky:compooper5",
+        "sound": "metal"
+    },"poopsky:poop_stool": {
+        "netease_model": "poopsky:poop_stool",
+        "sound": "mud"
+    },
+    "poopsky:compooper4_liqud": {
+        "netease_model": "poopsky:compooper5_liqud",
+        "sound": "metal"
+    },
+    "poopsky:maggots_state0": {
+        "netease_model": "poopsky:maggots_stage0",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state1": {
+        "netease_model": "poopsky:maggots_stage1",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state2": {
+        "netease_model": "poopsky:maggots_stage2",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state3": {
+        "netease_model": "poopsky:maggots_stage3",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state4": {
+        "netease_model": "poopsky:maggots_stage4",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state5": {
+        "netease_model": "poopsky:maggots_stage5",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state6": {
+        "netease_model": "poopsky:maggots_stage6",
+        "sound": "grass"
+    },
+    "poopsky:maggots_state7": {
+        "netease_model": "poopsky:maggots_stage7",
+        "sound": "grass"
+    },
+    "poopsky:poop_block": {
+        "sound": "mud",
+        "textures": "poopsky:poop_block"
+    },
+    
+    "poopsky:dried_poop_block": {
+        "sound": "tuff",
+        "textures": "poopsky:dried_poop_block"
+    },
+    "poopsky:poop_block_2": {
+        "sound": "mud",
+        "textures": "poopsky:poop_block_2"
+    },
+    "poopsky:poop_block_3": {
+        "sound": "mud",
+        "textures": "poopsky:poop_block_3"
+    },
+    "poopsky:poop_height1": {
+        "netease_model": "poopsky:poop_height1",
+        "sound": "mud"
+    },
+    "poopsky:poop_height2": {
+        "netease_model": "poopsky:poop_height2",
+        "sound": "mud"
+    },
+    "poopsky:poop_height3": {
+        "netease_model": "poopsky:poop_height3",
+        "sound": "mud"
+    },
+    "poopsky:poop_height4": {
+        "netease_model": "poopsky:poop_height4",
+        "sound": "mud"
+    },
+    "poopsky:poop_height5": {
+        "netease_model": "poopsky:poop_height5",
+        "sound": "mud"
+    },
+    "poopsky:poop_height6": {
+        "netease_model": "poopsky:poop_height6",
+        "sound": "mud"
+    },
+    "poopsky:poop_height7": {
+        "netease_model": "poopsky:poop_height7",
+        "sound": "mud"
+    },
+    "poopsky:poop_leave": {
+        "sound": "sculk_sensor",
+        "textures": "poopsky:poop_leave"
+    },
+    "poopsky:poop_leave_gold": {
+        "sound": "sculk_sensor",
+        "textures": "poopsky:poop_leave_gold"
+    },
+    "poopsky:poop_leave_iron": {
+        "sound": "sculk_sensor",
+        "textures": "poopsky:poop_leave_iron"
+    },
+    "poopsky:poop_log": {
+        "carried_textures": {
+            "down": "poop_log_top",
+            "side": "poop_log_side",
+            "up": "poop_log_top"
+        },
+        "sound": "wood",
+        "textures": {
+            "down": "poop_log_side",
+            "east": "poop_log_side",
+            "north": "poop_log_top",
+            "south": "poop_log_top",
+            "up": "poop_log_side",
+            "west": "poop_log_side"
+        }
+    },
+    "poopsky:poop_sapling": {
+        "netease_model": "poopsky:poop_sapling",
+        "sound": "mud"
+    },
+    "poopsky:toilet_acacia": {
+        "netease_model": "poopsky:toilet_acacia",
+        "sound": "wood"
+    },
+    "poopsky:toilet_bamboo": {
+        "netease_model": "poopsky:toilet_bamboo",
+        "sound": "wood"
+    },
+    "poopsky:toilet_big_oak": {
+        "netease_model": "poopsky:toilet_big_oak",
+        "sound": "wood"
+    },
+    "poopsky:toilet_birch": {
+        "netease_model": "poopsky:toilet_birch",
+        "sound": "wood"
+    },
+    "poopsky:toilet_black": {
+        "netease_model": "poopsky:toilet_black",
+        "sound": "stone"
+    },
+    "poopsky:toilet_black_lava": {
+        "netease_model": "poopsky:toilet_black_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_blue": {
+        "netease_model": "poopsky:toilet_blue",
+        "sound": "stone"
+    },
+    "poopsky:toilet_blue_lava": {
+        "netease_model": "poopsky:toilet_blue_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_brown": {
+        "netease_model": "poopsky:toilet_brown",
+        "sound": "stone"
+    },
+    "poopsky:toilet_brown_lava": {
+        "netease_model": "poopsky:toilet_brown_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_cherry": {
+        "netease_model": "poopsky:toilet_cherry",
+        "sound": "wood"
+    },
+    "poopsky:toilet_cobblestone": {
+        "netease_model": "poopsky:toilet_cobblestone",
+        "sound": "stone"
+    },
+    "poopsky:toilet_cobblestone_mossy": {
+        "netease_model": "poopsky:toilet_cobblestone_mossy",
+        "sound": "stone"
+    },
+    "poopsky:toilet_color": {
+        "netease_model": "poopsky:toilet_color",
+        "sound": "stone"
+    },
+    "poopsky:toilet_color_lava": {
+        "netease_model": "poopsky:toilet_color_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_crimson": {
+        "netease_model": "poopsky:toilet_crimson",
+        "sound": "wood"
+    },
+    "poopsky:toilet_cyan": {
+        "netease_model": "poopsky:toilet_cyan",
+        "sound": "stone"
+    },
+    "poopsky:toilet_cyan_lava": {
+        "netease_model": "poopsky:toilet_cyan_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_gray": {
+        "netease_model": "poopsky:toilet_gray",
+        "sound": "stone"
+    },
+    "poopsky:toilet_gray_lava": {
+        "netease_model": "poopsky:toilet_gray_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_green": {
+        "netease_model": "poopsky:toilet_green",
+        "sound": "stone"
+    },
+    "poopsky:toilet_green_lava": {
+        "netease_model": "poopsky:toilet_green_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_jungle": {
+        "netease_model": "poopsky:toilet_jungle",
+        "sound": "wood"
+    },
+    "poopsky:toilet_light_blue": {
+        "netease_model": "poopsky:toilet_light_blue",
+        "sound": "stone"
+    },
+    "poopsky:toilet_light_blue_lava": {
+        "netease_model": "poopsky:toilet_light_blue_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_lime": {
+        "netease_model": "poopsky:toilet_lime",
+        "sound": "stone"
+    },
+    "poopsky:toilet_lime_lava": {
+        "netease_model": "poopsky:toilet_lime_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_magenta": {
+        "netease_model": "poopsky:toilet_magenta",
+        "sound": "stone"
+    },
+    "poopsky:toilet_magenta_lava": {
+        "netease_model": "poopsky:toilet_magenta_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_mangrove": {
+        "netease_model": "poopsky:toilet_mangrove",
+        "sound": "wood"
+    },
+    "poopsky:toilet_oak": {
+        "netease_model": "poopsky:toilet_oak",
+        "sound": "wood"
+    },    
+    "poopsky:toilet_default": {
+        "netease_model": "poopsky:toilet_oak",
+        "sound": "wood"
+    },
+    "poopsky:toilet_orange": {
+        "netease_model": "poopsky:toilet_orange",
+        "sound": "stone"
+    },
+    "poopsky:toilet_orange_lava": {
+        "netease_model": "poopsky:toilet_orange_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_pink": {
+        "netease_model": "poopsky:toilet_pink",
+        "sound": "stone"
+    },
+    "poopsky:toilet_pink_lava": {
+        "netease_model": "poopsky:toilet_pink_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_purple": {
+        "netease_model": "poopsky:toilet_purple",
+        "sound": "stone"
+    },
+    "poopsky:toilet_purple_lava": {
+        "netease_model": "poopsky:toilet_purple_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_red": {
+        "netease_model": "poopsky:toilet_red",
+        "sound": "stone"
+    },
+    "poopsky:toilet_red_lava": {
+        "netease_model": "poopsky:toilet_red_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_silver": {
+        "netease_model": "poopsky:toilet_silver",
+        "sound": "stone"
+    },
+    "poopsky:toilet_silver_lava": {
+        "netease_model": "poopsky:toilet_silver_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_smooth_stone": {
+        "netease_model": "poopsky:toilet_smooth_stone",
+        "sound": "stone"
+    },
+    "poopsky:toilet_spruce": {
+        "netease_model": "poopsky:toilet_spruce",
+        "sound": "wood"
+    },
+    "poopsky:toilet_stone": {
+        "netease_model": "poopsky:toilet_stone",
+        "sound": "stone"
+    },
+    "poopsky:toilet_stonebrick": {
+        "netease_model": "poopsky:toilet_stonebrick",
+        "sound": "stone"
+    },
+    "poopsky:toilet_stonebrick_mossy": {
+        "netease_model": "poopsky:toilet_stonebrick_mossy",
+        "sound": "stone"
+    },
+    "poopsky:toilet_warped": {
+        "netease_model": "poopsky:toilet_warped",
+        "sound": "wood"
+    },
+    "poopsky:toilet_white": {
+        "netease_model": "poopsky:toilet_white",
+        "sound": "stone"
+    },
+    "poopsky:toilet_white_lava": {
+        "netease_model": "poopsky:toilet_white_lava",
+        "sound": "stone"
+    },
+    "poopsky:toilet_yellow": {
+        "netease_model": "poopsky:toilet_yellow",
+        "sound": "stone"
+    },
+    "poopsky:toilet_yellow_lava": {
+        "netease_model": "poopsky:toilet_yellow_lava",
+        "sound": "stone"
+    },
+    "poopsky:poop_cake_0": {
+        "netease_model": "poopsky:poop_cake",
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_1": {
+        "netease_model": "poopsky:poop_cake_1",
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_2": {
+        "netease_model": "poopsky:poop_cake_2",
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_3": {
+        "netease_model": "poopsky:poop_cake_3", 
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_4": {
+        "netease_model": "poopsky:poop_cake_4",
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_5": {
+        "netease_model": "poopsky:poop_cake_5",
+        "sound": "mud"
+    },
+    "poopsky:poop_cake_6": {
+        "netease_model": "poopsky:poop_cake_6",
+        "sound": "mud"
+    }
+}

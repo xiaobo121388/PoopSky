@@ -1,0 +1,140 @@
+{
+    "format_version": "1.13.0",
+    "netease:block_geometry": {
+        "bones": [
+            {
+                "cubes": [
+                    {
+                        "origin": [
+                            -15,
+                            0,
+                            1
+                        ],
+                        "pivot": [
+                            8,
+                            0,
+                            -8
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            2,
+                            8,
+                            14
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 0,
+                                "uv": [
+                                    13,
+                                    1
+                                ],
+                                "uv_size": [
+                                    2,
+                                    14
+                                ]
+                            },
+                            "east": {
+                                "texture": 2,
+                                "uv": [
+                                    1,
+                                    8
+                                ],
+                                "uv_size": [
+                                    14,
+                                    8
+                                ]
+                            },
+                            "north": {
+                                "texture": 2,
+                                "uv": [
+                                    1,
+                                    8
+                                ],
+                                "uv_size": [
+                                    2,
+                                    8
+                                ]
+                            },
+                            "south": {
+                                "texture": 2,
+                                "uv": [
+                                    13,
+                                    8
+                                ],
+                                "uv_size": [
+                                    2,
+                                    8
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    15,
+                                    15
+                                ],
+                                "uv_size": [
+                                    -2,
+                                    -14
+                                ]
+                            },
+                            "west": {
+                                "texture": 3,
+                                "uv": [
+                                    1,
+                                    8
+                                ],
+                                "uv_size": [
+                                    14,
+                                    8
+                                ]
+                            }
+                        }
+                    }
+                ],
+                "name": "bone",
+                "pivot": [
+                    8,
+                    0,
+                    -8
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "description": {
+            "identifier": "poopsky:poop_cake_6",
+            "textures": [
+                "poopsky:poop_cake_6_1",
+                "poopsky:poop_cake_6_2",
+                "poopsky:poop_cake_6_3",
+                "poopsky:poop_cake_6_4"
+            ],
+            "textures_descriptions": [
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                }
+            ],
+            "use_ao": true
+        }
+    }
+}

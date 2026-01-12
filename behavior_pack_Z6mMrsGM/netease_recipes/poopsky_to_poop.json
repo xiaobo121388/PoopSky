@@ -1,0 +1,26 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "poopsky:to_poop"
+        },
+        "ingredients": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "poopsky:poop_block"
+            }
+        ],
+        "result": {
+            "count": 4,
+            "data": 0,
+            "item": "poopsky:poop"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

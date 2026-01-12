@@ -1,0 +1,51 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:foil": false,
+            "minecraft:food": {
+                "can_always_eat": false,
+                "effects": [
+                    {
+                        "amplifier": 1,
+                        "chance": 1.0,
+                        "duration": 90,
+                        "name": "haste"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 0.5,
+                        "duration": 5,
+                        "name": "poison"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 0.5,
+                        "duration": 10,
+                        "name": "nausea"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 1.0,
+                        "duration": 1,
+                        "name": "blindness"
+                    },
+                    {
+                        "amplifier": 0,
+                        "chance": 1.0,
+                        "duration": 3,
+                        "name": "darkness"
+                    }
+                ],
+                "nutrition": 6,
+                "saturation_modifier": "normal"
+            },
+            "minecraft:max_stack_size": 64,
+            "minecraft:use_duration": 35.0
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop_bread"
+        }
+    }
+}

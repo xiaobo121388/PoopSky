@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_cocoa",
+	"parent_node":"poopsky_maggots",
+	"title": "巧克力！",
+	"unfinished_icon": "textures/items/dye_powder_brown",
+	"finished_icon": "textures/items/dye_powder_brown",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:cocoa_beans"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从蛆作物中获得可可豆",
+	"is_hidden":false,
+	"finish_tip":true
+}

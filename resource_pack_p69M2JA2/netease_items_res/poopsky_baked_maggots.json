@@ -1,0 +1,11 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "poopsky:baked_maggots"
+        },
+        "description": {
+            "identifier": "poopsky:baked_maggots"
+        }
+    }
+}

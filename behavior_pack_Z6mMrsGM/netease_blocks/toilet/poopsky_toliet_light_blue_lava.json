@@ -1,0 +1,45 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "minecraft:block_light_emission":{
+                "emission": 1
+            },
+            "netease:render_layer": {
+                "value": "blend"
+            },
+            "netease:solid": {
+                "value": false
+            },
+            "netease:face_directional":{
+                "type": "direction"
+            },
+            "netease:neighborchanged_sendto_script":{
+                "value":true
+            },
+            "netease:on_stand_on":{
+                "send_python_event":true
+            },
+            "minecraft:destroy_time":{
+                "value": 2.0
+            },
+            "minecraft:explosion_resistance":{
+                "value":1200
+            },
+            "netease:tier":{
+                "digger":"hatchet"
+
+            },
+            "netease:block_entity":{}
+
+            
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:toilet_light_blue_lava"
+        }
+    }
+}

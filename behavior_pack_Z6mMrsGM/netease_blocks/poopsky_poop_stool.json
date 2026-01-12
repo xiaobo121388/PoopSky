@@ -1,0 +1,60 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "netease:listen_block_remove":{
+                "value":true
+            },
+            "netease:solid": {
+                "value": false
+            },
+            "netease:render_layer": {
+                "value": "alpha"
+            },
+            "netease:aabb": {
+                "collision": {
+                    "min": [
+                        0.25,
+                        0.0,
+                        0.25
+                    ],
+                    "max": [
+                        0.75,
+                        0.5,
+                        0.75
+                    ]
+                },
+                "clip": {
+                    "min": [
+                        0.25,
+                        0.0,
+                        0.25
+                    ],
+                    "max": [
+                        0.75,
+                        0.5,
+                        0.75
+                    ]
+                }
+            },
+            "minecraft:destroy_time":{
+                "value": 1
+            },
+            "netease:tier":{
+                "digger":"hoe"
+
+            },
+            "netease:redstone_property":{
+                "value": "break_on_push"
+            },
+            "minecraft:friction":0.7
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop_stool"
+        }
+    }
+}

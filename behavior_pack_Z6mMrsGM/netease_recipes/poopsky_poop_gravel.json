@@ -1,0 +1,33 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:poop_gravel"
+        },
+        "key": {
+            "C": {
+                "data": 0,
+                "item": "minecraft:gravel"
+            },
+            "D": {
+                "data": 0,
+                "item": "poopsky:poop_block"
+            }
+        },
+        "pattern": [
+            "DC",
+            "CD"
+        ],
+        "result": {
+            "count": 4,
+            "data": 0,
+            "item": "minecraft:dirt"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

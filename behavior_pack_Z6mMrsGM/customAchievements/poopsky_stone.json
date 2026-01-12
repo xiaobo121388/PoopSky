@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_stone",
+	"parent_node":"poopsky_lava",
+	"title": "无中生有",
+	"unfinished_icon": "textures/ui/cobblestone",
+	"finished_icon": "textures/ui/cobblestone",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:cobblestone"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a修建一个刷石机",
+	"is_hidden":false,
+	"finish_tip":true
+}

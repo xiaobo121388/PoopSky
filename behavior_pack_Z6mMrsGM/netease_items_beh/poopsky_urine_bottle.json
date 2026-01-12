@@ -1,0 +1,25 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:foil": false,
+            "minecraft:food": {
+                "can_always_eat": true,
+                "effects": [
+                    {
+                        "amplifier": 0,
+                        "chance": 1.0,
+                        "duration": 30,
+                        "name": "poison"
+                    }
+                ]
+            },
+            "minecraft:max_stack_size": 16,
+            "minecraft:use_duration": 35.0
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:urine_bottle"
+        }
+    }
+}

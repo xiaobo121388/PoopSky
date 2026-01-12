@@ -1,0 +1,29 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:carfting_table"
+        },
+        "key": {
+            "D": {
+                "data": 0,
+                "item": "poopsky:spall"
+            }
+        },
+        "pattern": [
+            "DD",
+            "DD"
+        ],
+        "result": {
+            "count": 1,
+            "data": 0,
+            "item": "minecraft:crafting_table"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

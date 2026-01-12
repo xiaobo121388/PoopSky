@@ -1,0 +1,10 @@
+{
+    "category":[
+        {
+            "name":"poopsky", //分页名称，自定义物品的json中category的值
+            "labelText":"itemCategory.name.poopsky", //分页描述，可在zh_CN.lang中设置中文名称
+            "icon": "textures/items/poop", //分页图标路径
+            "sort_by_identifier" : true //分页内的item是否进行排序（选填，默认false）
+        }
+    ]
+}

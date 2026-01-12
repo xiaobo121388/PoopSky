@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_ball",
+	"parent_node":"poopsky_poop_block",
+	"title": "金坷垃",
+	"unfinished_icon": "textures/items/poop_ball",
+	"finished_icon": "textures/items/poop_ball",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:poop_ball"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a粪便有同骨粉一样的催熟功能",
+	"is_hidden":false,
+	"finish_tip":true
+}

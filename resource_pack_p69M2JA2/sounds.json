@@ -1,0 +1,16 @@
+{
+   "individual_event_sounds" : {
+      "events" : {
+         "poop1" : {
+            "pitch" : 1.0,
+            "sound" : "poop1",
+            "volume" : 1
+         },
+         "poop2" : {
+            "pitch" : 1.0,
+            "sound" : "poop2",
+            "volume" : 1
+         }
+      }
+   }
+}

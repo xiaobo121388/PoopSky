@@ -1,0 +1,25 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "poopsky:baked_maggots"
+        },
+        "input": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:maggots_seeds"
+        },
+        "output": {
+            "count": 1,
+            "data": 0,
+            "item": "poopsky:baked_maggots"
+        },
+        "tags": [
+            "smoker",
+            "furnace"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

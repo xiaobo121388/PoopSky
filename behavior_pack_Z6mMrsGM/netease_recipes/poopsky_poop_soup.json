@@ -1,0 +1,48 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:poop_soup"
+        },
+        "key": {
+            "A": {
+                "data": 0,
+                "item": "minecraft:bowl"
+            },
+            "B": {
+                "data": 0,
+                "item": "poopsky:poop"
+            },
+            "C": {
+                "data": 0,
+                "item": "poopsky:maggots_seeds"
+            },
+            "D": {
+                "data": 0,
+                "item": "poopsky:urine_bottle"
+            }
+        },
+        "pattern": [
+            "ABC",
+            "D  "
+        ],
+        "result": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "poopsky:poop_soup"
+            },
+            {
+                "count": 1,
+                "data": 0,
+                "item": "minecraft:glass_bottle"
+            }
+        ],
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "netease:solid": {
+                "value": false
+            },
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "minecraft:destroy_time":{
+                "value": 1
+            },
+            "netease:on_stand_on": {
+                "send_python_event":true
+            },
+            "netease:tier":{
+                "digger":"hoe"
+
+            },
+            "netease:aabb":{
+                "collision":{
+                    "min":[0,0,0],
+                    "max":[1,0.125,1]
+                },
+                "clip":{
+                    "min":[0,0,0],
+                    "max":[1,0.125,1]
+                }
+
+            },
+            "netease:fuel":{
+                "duration":20
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/poop_ball.json"
+            }
+
+            
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop_height1"
+        }
+    }
+}

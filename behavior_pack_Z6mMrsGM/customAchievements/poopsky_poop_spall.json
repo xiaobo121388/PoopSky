@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_spall",
+	"parent_node":"poopsky_poop_sapling",
+	"title": "石粒",
+	"unfinished_icon": "textures/items/spall",
+	"finished_icon": "textures/items/spall",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:spall"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a破坏粪便木以获得石粒",
+	"is_hidden":false,
+	"finish_tip":true
+}

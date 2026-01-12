@@ -1,0 +1,27 @@
+{
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "69fbf987-c12b-4057-a170-674d1b68a38e",
+      "version": [
+        0,
+        0,
+        3
+      ]
+    }
+  ],
+  "header": {
+    "uuid": "c8f8dbc1-dcdc-49c3-a4dc-734667a62418",
+    "version": [
+      0,
+      0,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ]
+  },
+  "format_version": 1
+}

@@ -1,0 +1,12 @@
+{
+	"node_ID": "poopsky_end",
+	"parent_node":"poopsky_neither",
+	"title": "终末之始",
+	"unfinished_icon": "textures/ui/end",
+	"finished_icon": "textures/ui/end",
+	"use_default_icon_background": true,
+	"goal_number":1,
+	"node_description":"§a抵达末地",
+	"is_hidden":false,
+	"finish_tip":true
+}

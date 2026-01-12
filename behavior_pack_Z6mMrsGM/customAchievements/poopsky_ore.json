@@ -1,0 +1,11 @@
+{
+	"node_ID": "poopsky_ore",
+	"parent_node":"poopsky_lava",
+	"title": "矿石收藏家",
+	"unfinished_icon": "textures/blocks/deepslate_diamond_ore",
+	"finished_icon": "textures/blocks/deepslate_diamond_ore",
+	"use_default_icon_background": true,
+	"node_description":"§a在锻造台中合成所有原矿",
+	"is_hidden":false,
+	"finish_tip":true
+}

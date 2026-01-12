@@ -1,0 +1,28 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "minecraft:destroy_time":{
+                "value": 0.2
+            },
+            "netease:render_layer": {
+                "value": "alpha"
+            },
+            "netease:random_tick": {
+                "enable": true,
+                "tick_to_script": true
+            },
+            "netease:no_crop_face_block":{},
+            "minecraft:loot": {
+                "table": "loot_tables/poop_leave.json"
+            }
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop_leave"
+        }
+    }
+}

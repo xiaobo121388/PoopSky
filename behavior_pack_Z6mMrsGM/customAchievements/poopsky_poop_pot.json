@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_pot",
+	"parent_node":"poopsky_poop_spall",
+	"title": "粪桶",
+	"unfinished_icon": "textures/ui/compooper",
+	"finished_icon": "textures/ui/compooper",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:compooper0"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成一个粪桶，往粪桶堆粪以获取树苗，往粪桶倒尿并且在底部放置热源以获取干净水",
+	"is_hidden":false,
+	"finish_tip":true
+}

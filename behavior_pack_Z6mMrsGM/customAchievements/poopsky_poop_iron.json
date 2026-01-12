@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_iron",
+	"parent_node":"poopsky_poop_sapling",
+	"title": "屎里掺铁",
+	"unfinished_icon": "textures/items/iron_nugget",
+	"finished_icon": "textures/items/iron_nugget",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:iron_nugget"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从含铁的粪便树叶中获得铁粒",
+	"is_hidden":false,
+	"finish_tip":true
+}

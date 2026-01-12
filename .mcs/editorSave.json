@@ -1,0 +1,900 @@
+{
+    "Addon": {
+        "EnchantSetting": {
+            "amplifier": 1
+        },
+        "PackResourceSortData": {
+            "16384_poopsky": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1750390819.7293472
+            },
+            "16_economy_trades/nitwit_trades": {
+                "createTime": 1750851935.7738805,
+                "modifyTime": 1750856169.0623307
+            },
+            "16_economy_trades/unskilled_trades": {
+                "createTime": 1750851935.7738805,
+                "modifyTime": 1750851935.7738805
+            },
+            "16_trade": {
+                "createTime": 1750851963.940173,
+                "modifyTime": 1750853008.1395204
+            },
+            "1_minecraft:chicken": {
+                "createTime": 1751020503.3621829,
+                "modifyTime": 1751020503.3621829
+            },
+            "1_minecraft:villager_v2": {
+                "createTime": 1750851935.769383,
+                "modifyTime": 1750855893.957582
+            },
+            "1_poopsky:poop_ball": {
+                "createTime": 1750851935.769383,
+                "modifyTime": 1750851935.769383
+            },
+            "1_poopsky:poop_boom": {
+                "createTime": 1750470826.565585,
+                "modifyTime": 1750470826.565585
+            },
+            "1_poopsky:poop_height": {
+                "createTime": 1750470826.565585,
+                "modifyTime": 1750470826.565585
+            },
+            "1_poopsky:poop_stool_entity": {
+                "createTime": 1751020503.3621829,
+                "modifyTime": 1751027427.1419733
+            },
+            "1_poopsky:toilet_plug": {
+                "createTime": 1750942431.8429084,
+                "modifyTime": 1750942431.8429084
+            },
+            "262144_poopsky_cocoa": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_deepstone": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_dirt": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_end": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_gravel": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_lava": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_moss_block": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_neither": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_ore": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_parrot": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_pointed_dripstone": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_poop_ball": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_block": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_poop_bread": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_chill": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_gold": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_gold_apple": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_iron": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_poop_iron_pot": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_poop_maggots": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_poop_pot": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_pot_redstone": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_pot_sapling": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_pot_water": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750954242.8675342
+            },
+            "262144_poopsky_poop_sapling": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_poop_spall": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750950991.9381852
+            },
+            "262144_poopsky_pumpkin_seeds": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_sand": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_stone": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_villager": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_villager_emerald": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_villager_hero": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "262144_poopsky_villager_iron": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "262144_poopsky_wheat": {
+                "createTime": 1750942431.849413,
+                "modifyTime": 1750942431.849413
+            },
+            "2_poopsky:baked_maggots": {
+                "createTime": 1750669231.7286353,
+                "modifyTime": 1750669347.7804155
+            },
+            "2_poopsky:dragon_breath_chili": {
+                "createTime": 1750830342.0387025,
+                "modifyTime": 1750830822.2640827
+            },
+            "2_poopsky:item": {
+                "createTime": 1750669038.7835138,
+                "modifyTime": 1750669055.2073822
+            },
+            "2_poopsky:maggots_seeds": {
+                "createTime": 1750669070.3611271,
+                "modifyTime": 1750674997.0003257
+            },
+            "2_poopsky:poop": {
+                "createTime": 1750390860.3022676,
+                "modifyTime": 1751026038.8301253
+            },
+            "2_poopsky:poop_ball": {
+                "createTime": 1750830171.1222994,
+                "modifyTime": 1751026068.6846254
+            },
+            "2_poopsky:poop_bread": {
+                "createTime": 1750669400.5099864,
+                "modifyTime": 1750669818.877128
+            },
+            "2_poopsky:poop_cake": {
+                "createTime": 1750857818.986089,
+                "modifyTime": 1750857841.138281
+            },
+            "2_poopsky:poop_dumplings": {
+                "createTime": 1750669851.9459689,
+                "modifyTime": 1750669851.9485006
+            },
+            "2_poopsky:poop_soup": {
+                "createTime": 1750669952.0206594,
+                "modifyTime": 1750830467.5036328
+            },
+            "2_poopsky:spall": {
+                "createTime": 1750675038.9548101,
+                "modifyTime": 1750675055.2056665
+            },
+            "2_poopsky:toilet_linker": {
+                "createTime": 1750856587.4387484,
+                "modifyTime": 1750857244.3781
+            },
+            "2_poopsky:toilet_plug": {
+                "createTime": 1750856497.3479166,
+                "modifyTime": 1750856537.911735
+            },
+            "2_poopsky:urine_bottle": {
+                "createTime": 1750830868.5077102,
+                "modifyTime": 1750831032.454277
+            },
+            "32768_sound_definitions": {
+                "createTime": 1750470826.5665853,
+                "modifyTime": 1750470826.5665853
+            },
+            "32_bamboo_poop": {
+                "createTime": 1750949499.9790573,
+                "modifyTime": 1750949539.4268858
+            },
+            "32_compooper": {
+                "createTime": 1750950363.442392,
+                "modifyTime": 1750950407.7633798
+            },
+            "32_dried_poop_block": {
+                "createTime": 1751025635.8421578,
+                "modifyTime": 1751025645.0692472
+            },
+            "32_maggots": {
+                "createTime": 1750950016.9168932,
+                "modifyTime": 1750950070.98134
+            },
+            "32_poop_ball": {
+                "createTime": 1750951534.999103,
+                "modifyTime": 1750951543.1912594
+            },
+            "32_poop_leave": {
+                "createTime": 1750675122.9103603,
+                "modifyTime": 1750949742.1267796
+            },
+            "32_poop_leave - 副本": {
+                "createTime": 1750949611.9294255,
+                "modifyTime": 1750949611.9294255
+            },
+            "32_poop_leave_gold": {
+                "createTime": 1750676136.124589,
+                "modifyTime": 1750676151.325425
+            },
+            "32_poop_leave_iron": {
+                "createTime": 1750676096.7418644,
+                "modifyTime": 1750676109.0934477
+            },
+            "32_poop_log": {
+                "createTime": 1750675858.8021097,
+                "modifyTime": 1750675930.4201655
+            },
+            "32_poop_loot": {
+                "createTime": 1750655936.5864332,
+                "modifyTime": 1750655954.52302
+            },
+            "32_poop_maggots": {
+                "createTime": 1750949620.347796,
+                "modifyTime": 1750949726.453813
+            },
+            "4096_poopsky:intestinal_spasm": {
+                "createTime": 1750942431.848413,
+                "modifyTime": 1750942431.848413
+            },
+            "4_poopsky:bamboo_bamboo_stem": {
+                "createTime": 1750777986.2900383,
+                "modifyTime": 1751025343.0998123
+            },
+            "4_poopsky:bamboo_leave": {
+                "createTime": 1750777986.2910378,
+                "modifyTime": 1751025343.0978107
+            },
+            "4_poopsky:bamboo_sapling": {
+                "createTime": 1750777986.292037,
+                "modifyTime": 1751025343.1028175
+            },
+            "4_poopsky:bamboo_small_leave": {
+                "createTime": 1750777986.292037,
+                "modifyTime": 1751025343.0943003
+            },
+            "4_poopsky:compooper0": {
+                "createTime": 1750826220.5795498,
+                "modifyTime": 1750955769.888407
+            },
+            "4_poopsky:compooper1": {
+                "createTime": 1750826220.5805476,
+                "modifyTime": 1750955769.8827393
+            },
+            "4_poopsky:compooper1_liqud": {
+                "createTime": 1750851935.772896,
+                "modifyTime": 1750955769.8767
+            },
+            "4_poopsky:compooper2": {
+                "createTime": 1750826220.581547,
+                "modifyTime": 1750955769.8731456
+            },
+            "4_poopsky:compooper2_liqud": {
+                "createTime": 1750851935.7718754,
+                "modifyTime": 1750955769.870127
+            },
+            "4_poopsky:compooper3": {
+                "createTime": 1750826220.581547,
+                "modifyTime": 1750955769.8661046
+            },
+            "4_poopsky:compooper3_liqud": {
+                "createTime": 1750851935.7703688,
+                "modifyTime": 1750955769.8575795
+            },
+            "4_poopsky:compooper4": {
+                "createTime": 1750828793.9919157,
+                "modifyTime": 1750955769.862612
+            },
+            "4_poopsky:compooper4_liqud": {
+                "createTime": 1750851935.7703688,
+                "modifyTime": 1750955769.8470352
+            },
+            "4_poopsky:dried_poop_block": {
+                "createTime": 1751020503.3657124,
+                "modifyTime": 1751025756.827327
+            },
+            "4_poopsky:maggots_state0": {
+                "createTime": 1750822417.0911376,
+                "modifyTime": 1751025316.9982803
+            },
+            "4_poopsky:maggots_state1": {
+                "createTime": 1750822417.0921404,
+                "modifyTime": 1751025316.9957654
+            },
+            "4_poopsky:maggots_state2": {
+                "createTime": 1750822417.0921404,
+                "modifyTime": 1751025316.9907649
+            },
+            "4_poopsky:maggots_state3": {
+                "createTime": 1750822417.0921404,
+                "modifyTime": 1751025316.985248
+            },
+            "4_poopsky:maggots_state4": {
+                "createTime": 1750822417.093143,
+                "modifyTime": 1751025316.9822416
+            },
+            "4_poopsky:maggots_state5": {
+                "createTime": 1750822417.0896351,
+                "modifyTime": 1751025316.974228
+            },
+            "4_poopsky:maggots_state6": {
+                "createTime": 1750822417.0921404,
+                "modifyTime": 1751025316.9797356
+            },
+            "4_poopsky:maggots_state7": {
+                "createTime": 1750822417.0896351,
+                "modifyTime": 1751025316.9777384
+            },
+            "4_poopsky:poop_block": {
+                "createTime": 1750470826.565585,
+                "modifyTime": 1751025748.5751107
+            },
+            "4_poopsky:poop_block_2": {
+                "createTime": 1750470826.5665853,
+                "modifyTime": 1751025748.11438
+            },
+            "4_poopsky:poop_block_3": {
+                "createTime": 1750470826.565585,
+                "modifyTime": 1751025747.59926
+            },
+            "4_poopsky:poop_height": {
+                "createTime": 1750470826.565585,
+                "modifyTime": 1750470826.565585
+            },
+            "4_poopsky:poop_height1": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.226094
+            },
+            "4_poopsky:poop_height2": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2225761
+            },
+            "4_poopsky:poop_height3": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2148814
+            },
+            "4_poopsky:poop_height4": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2083604
+            },
+            "4_poopsky:poop_height5": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2200742
+            },
+            "4_poopsky:poop_height6": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2118688
+            },
+            "4_poopsky:poop_height7": {
+                "createTime": 1750664207.0617924,
+                "modifyTime": 1751025837.2043645
+            },
+            "4_poopsky:poop_leave": {
+                "createTime": 1750686276.6016202,
+                "modifyTime": 1750686276.6016202
+            },
+            "4_poopsky:poop_leave_gold": {
+                "createTime": 1750686276.6016202,
+                "modifyTime": 1750686276.6016202
+            },
+            "4_poopsky:poop_leave_iron": {
+                "createTime": 1750686276.6001143,
+                "modifyTime": 1750686276.6001143
+            },
+            "4_poopsky:poop_log": {
+                "createTime": 1750669001.127534,
+                "modifyTime": 1750669001.127534
+            },
+            "4_poopsky:poop_sapling": {
+                "createTime": 1750686276.6016202,
+                "modifyTime": 1750950701.8428104
+            },
+            "4_poopsky:poop_stool": {
+                "createTime": 1750856439.878369,
+                "modifyTime": 1751027693.1665394
+            },
+            "4_poopsky:toilet_acacia": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7900991
+            },
+            "4_poopsky:toilet_bamboo": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7934315
+            },
+            "4_poopsky:toilet_big_oak": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7767432
+            },
+            "4_poopsky:toilet_birch": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7867455
+            },
+            "4_poopsky:toilet_black": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.780238
+            },
+            "4_poopsky:toilet_black_lava": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.7742236
+            },
+            "4_poopsky:toilet_blue": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.7692351
+            },
+            "4_poopsky:toilet_blue_lava": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.757986
+            },
+            "4_poopsky:toilet_brown": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.7656827
+            },
+            "4_poopsky:toilet_brown_lava": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.7620296
+            },
+            "4_poopsky:toilet_cherry": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7471085
+            },
+            "4_poopsky:toilet_cobblestone": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7514012
+            },
+            "4_poopsky:toilet_cobblestone_mossy": {
+                "createTime": 1750390819.728347,
+                "modifyTime": 1751029068.7544734
+            },
+            "4_poopsky:toilet_color": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.7446074
+            },
+            "4_poopsky:toilet_color_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.7416139
+            },
+            "4_poopsky:toilet_crimson": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7384753
+            },
+            "4_poopsky:toilet_cyan": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.73105
+            },
+            "4_poopsky:toilet_cyan_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.7343483
+            },
+            "4_poopsky:toilet_default": {
+                "createTime": 1750942431.8449051,
+                "modifyTime": 1751028954.5467532
+            },
+            "4_poopsky:toilet_gray": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.7235274
+            },
+            "4_poopsky:toilet_gray_lava": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.7270515
+            },
+            "4_poopsky:toilet_green": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.7205257
+            },
+            "4_poopsky:toilet_green_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.7175333
+            },
+            "4_poopsky:toilet_jungle": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7105875
+            },
+            "4_poopsky:toilet_light_blue": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.7065485
+            },
+            "4_poopsky:toilet_light_blue_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.7139683
+            },
+            "4_poopsky:toilet_lime": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.7021482
+            },
+            "4_poopsky:toilet_lime_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.6976824
+            },
+            "4_poopsky:toilet_magenta": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.6941538
+            },
+            "4_poopsky:toilet_magenta_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.6911461
+            },
+            "4_poopsky:toilet_mangrove": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.6832993
+            },
+            "4_poopsky:toilet_oak": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.6871371
+            },
+            "4_poopsky:toilet_orange": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.676777
+            },
+            "4_poopsky:toilet_orange_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.671776
+            },
+            "4_poopsky:toilet_pink": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.659184
+            },
+            "4_poopsky:toilet_pink_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.6651866
+            },
+            "4_poopsky:toilet_purple": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.6536772
+            },
+            "4_poopsky:toilet_purple_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.6476853
+            },
+            "4_poopsky:toilet_red": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.6413684
+            },
+            "4_poopsky:toilet_red_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.6370075
+            },
+            "4_poopsky:toilet_silver": {
+                "createTime": 1750751470.6006134,
+                "modifyTime": 1751029068.6286242
+            },
+            "4_poopsky:toilet_silver_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.8406444
+            },
+            "4_poopsky:toilet_smooth_stone": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.8041728
+            },
+            "4_poopsky:toilet_spruce": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.8350923
+            },
+            "4_poopsky:toilet_stone": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.8315701
+            },
+            "4_poopsky:toilet_stonebrick": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.8001163
+            },
+            "4_poopsky:toilet_stonebrick_mossy": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.7969117
+            },
+            "4_poopsky:toilet_warped": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1751029068.8270423
+            },
+            "4_poopsky:toilet_white": {
+                "createTime": 1750751470.6026118,
+                "modifyTime": 1751029068.8235142
+            },
+            "4_poopsky:toilet_white_lava": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.8139727
+            },
+            "4_poopsky:toilet_yellow": {
+                "createTime": 1750751470.6016133,
+                "modifyTime": 1751029068.819526
+            },
+            "4_poopsky:toilet_yellow_lava": {
+                "createTime": 1750751470.6031184,
+                "modifyTime": 1751029068.8078525
+            },
+            "4_sky_wc:toilet_oak": {
+                "createTime": 1750305328.9175327,
+                "modifyTime": 1750380198.4549522
+            },
+            "4_sky_wc:toliet": {
+                "createTime": 1750250377.9695146,
+                "modifyTime": 1750261899.455416
+            },
+            "8192_poopsky": {
+                "createTime": 1750390819.7293472,
+                "modifyTime": 1750390819.7293472
+            },
+            "8_poopsky:baked_maggots": {
+                "createTime": 1751022190.4253619,
+                "modifyTime": 1751022215.5809412
+            },
+            "8_poopsky:carfting_table": {
+                "createTime": 1750951318.0930874,
+                "modifyTime": 1750951463.5939
+            },
+            "8_poopsky:compooper": {
+                "createTime": 1750942866.6426282,
+                "modifyTime": 1750942930.7019565
+            },
+            "8_poopsky:dried_poop_block": {
+                "createTime": 1750957631.1819992,
+                "modifyTime": 1750957659.0099292
+            },
+            "8_poopsky:fangjieshi": {
+                "createTime": 1751022034.553849,
+                "modifyTime": 1751022070.304426
+            },
+            "8_poopsky:gravel": {
+                "createTime": 1750943855.0453398,
+                "modifyTime": 1750948857.047576
+            },
+            "8_poopsky:mossstone": {
+                "createTime": 1750954044.2981956,
+                "modifyTime": 1750954074.048331
+            },
+            "8_poopsky:ninghuiyan": {
+                "createTime": 1751022101.9843376,
+                "modifyTime": 1751022151.5912504
+            },
+            "8_poopsky:poop_block": {
+                "createTime": 1750942496.2741394,
+                "modifyTime": 1750948765.0190387
+            },
+            "8_poopsky:poop_bread": {
+                "createTime": 1750942694.7388809,
+                "modifyTime": 1750942721.7049663
+            },
+            "8_poopsky:poop_fire": {
+                "createTime": 1751020557.6405404,
+                "modifyTime": 1751020557.6405404
+            },
+            "8_poopsky:poop_gravel": {
+                "createTime": 1751020584.067163,
+                "modifyTime": 1751020635.6339884
+            },
+            "8_poopsky:poop_height": {
+                "createTime": 1750943179.7998433,
+                "modifyTime": 1750948857.051577
+            },
+            "8_poopsky:poop_linker": {
+                "createTime": 1750942769.2227025,
+                "modifyTime": 1750942805.7346928
+            },
+            "8_poopsky:poop_soup": {
+                "createTime": 1750942958.530521,
+                "modifyTime": 1750948857.0410638
+            },
+            "8_poopsky:poopsky_toilet_acacia": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_bamboo": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_big_oak": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:poopsky_toilet_birch": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_black": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_blue": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_brown": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:poopsky_toilet_cherry": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_cobblestone": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_cobblestone_mossy": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_color": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_crimson": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_cyan": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_gray": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:poopsky_toilet_green": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_jungle": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_light_blue": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_lime": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_magenta": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_mangrove": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_orange": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_pink": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_purple": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_red": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_silver": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_smooth_stone": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:poopsky_toilet_spruce": {
+                "createTime": 1750947038.5725617,
+                "modifyTime": 1750947038.5725617
+            },
+            "8_poopsky:poopsky_toilet_stone": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_stonebrick": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_stonebrick_mossy": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_warped": {
+                "createTime": 1750947038.573562,
+                "modifyTime": 1750947038.573562
+            },
+            "8_poopsky:poopsky_toilet_white": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:poopsky_toilet_yellow": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            },
+            "8_poopsky:recipe": {
+                "createTime": 1750853502.819415,
+                "modifyTime": 1750853502.819415
+            },
+            "8_poopsky:shizhui": {
+                "createTime": 1750950928.1113348,
+                "modifyTime": 1750950958.7332492
+            },
+            "8_poopsky:spall": {
+                "createTime": 1750943826.401601,
+                "modifyTime": 1750943841.9879913
+            },
+            "8_poopsky:to_poop": {
+                "createTime": 1751020660.49049,
+                "modifyTime": 1751020684.4921775
+            },
+            "8_poopsky:toilet_oak": {
+                "createTime": 1750947038.5745616,
+                "modifyTime": 1750947038.5745616
+            }
+        },
+        "PlayerEffectSetting": {
+            "amplifier": 1,
+            "duration": 10
+        },
+        "PresetInstanceTreeData": [
+
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_sapling",
+	"parent_node":"poopsky_poop_block",
+	"title": "快点端上来罢",
+	"unfinished_icon": "textures/ui/poop_sapling",
+	"finished_icon": "textures/ui/poop_sapling",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:poop_sapling"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a对粪便块使用粪便获得粪便树苗和竹子",
+	"is_hidden":false,
+	"finish_tip":true
+}

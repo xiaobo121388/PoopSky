@@ -1,0 +1,82 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.toilet_oak",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "toilet",
+					"pivot": [-3, 0, -8],
+					"cubes": [
+						{
+							"origin": [-3, 12, -7],
+							"size": [6, 2, 14],
+							"uv": {
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "water"}
+							}
+						},
+						{
+							"origin": [3, 0, -8],
+							"size": [5, 16, 16],
+							"uv": {
+								"north": {"uv": [11, 0], "uv_size": [5, 16]},
+								"east": {"uv": [0, 0], "uv_size": [16, 16]},
+								"south": {"uv": [0, 0], "uv_size": [5, 16]},
+								"west": {"uv": [0, 0], "uv_size": [16, 16]},
+								"up": {"uv": [5, 16], "uv_size": [-5, -16]},
+								"down": {"uv": [5, 16], "uv_size": [-5, -16]}
+							}
+						},
+						{
+							"origin": [-8, 0, -8],
+							"size": [5, 16, 16],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [5, 16]},
+								"east": {"uv": [0, 0], "uv_size": [16, 16]},
+								"south": {"uv": [11, 0], "uv_size": [5, 16]},
+								"west": {"uv": [0, 0], "uv_size": [16, 16]},
+								"up": {"uv": [16, 16], "uv_size": [-5, -16]},
+								"down": {"uv": [16, 16], "uv_size": [-5, -16]}
+							}
+						},
+						{
+							"origin": [-3, 12, 7],
+							"size": [6, 4, 1],
+							"uv": {
+								"north": {"uv": [5, 0], "uv_size": [6, 4]},
+								"south": {"uv": [5, 0], "uv_size": [6, 4]},
+								"up": {"uv": [11, 16], "uv_size": [-6, -1]}
+							}
+						},
+						{
+							"origin": [-3, 12, -8],
+							"size": [6, 4, 1],
+							"uv": {
+								"north": {"uv": [5, 0], "uv_size": [6, 4]},
+								"south": {"uv": [5, 0], "uv_size": [6, 4]},
+								"up": {"uv": [11, 1], "uv_size": [-6, -1]}
+							}
+						},
+						{
+							"origin": [-3, 0, -8],
+							"size": [6, 12, 16],
+							"uv": {
+								"north": {"uv": [5, 4], "uv_size": [6, 12]},
+								"south": {"uv": [5, 4], "uv_size": [6, 12]},
+								"up": {"uv": [11, 16], "uv_size": [-6, -16]},
+								"down": {"uv": [11, 16], "uv_size": [-6, -16]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

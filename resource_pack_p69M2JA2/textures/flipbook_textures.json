@@ -1,0 +1,44 @@
+[
+    
+    {
+        "atlas_tile": "poopsky:poop_liquid",
+        "flipbook_texture": "textures/blocks/poop_liquid",
+        "ticks_per_frame": 10,
+        "blend_frames":false
+    },
+    {
+        "atlas_tile": "poopsky:poop_block_2",
+        "flipbook_texture": "textures/blocks/poop_block_liquids",
+        "ticks_per_frame": 5,
+        "blend_frames":false
+    },
+    {
+        "atlas_tile": "poopsky:poop_block_3",
+        "flipbook_texture": "textures/blocks/poop_block_maggots",
+        "ticks_per_frame": 2,
+        "blend_frames":false
+    },
+    {
+        "atlas_tile": "poopsky:toilet_color",
+        "flipbook_texture": "textures/blocks/rainbow_concrete",
+        "ticks_per_frame": 10,
+        "blend_frames":true
+    },
+    {
+        "atlas_tile": "poopsky:poop_liquid_lava",
+        "flipbook_texture": "textures/blocks/lava_flow",
+        "ticks_per_frame": 5,
+        "blend_frames":false
+    },
+    {
+    "flipbook_texture": "textures/blocks/water_still",
+    "atlas_tile": "poopsky:still_water_grey",
+    "ticks_per_frame": 2
+  },
+    {
+    "flipbook_texture": "textures/blocks/poop_liqud",
+    "atlas_tile": "poopsky:poop_liqud",
+    "ticks_per_frame": 2
+  }
+    
+]

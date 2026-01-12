@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_bread",
+	"parent_node":"poopsky_villager_emerald",
+	"title": "嗯！嘛！啊！",
+	"unfinished_icon": "textures/items/poop_bread",
+	"finished_icon": "textures/items/poop_bread",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:raw_copper"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a用粪便面包在造粪者那里换取粗铜",
+	"is_hidden":false,
+	"finish_tip":true
+}

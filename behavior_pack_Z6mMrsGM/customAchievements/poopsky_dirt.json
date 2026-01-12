@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_dirt",
+	"parent_node":"poopsky_pointed_dripstone",
+	"title": "尘归尘，土归土",
+	"unfinished_icon": "textures/ui/dirt",
+	"finished_icon": "textures/ui/dirt",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:dirt"
+
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a在粪便块下方间隔一个完整方块并放置滴水石锥，一段时间后粪便块会转换成泥土，就像是泥巴变成粘土一样",
+	"is_hidden":false,
+	"finish_tip":true
+}

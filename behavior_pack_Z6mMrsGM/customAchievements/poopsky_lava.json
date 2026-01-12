@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_lava",
+	"parent_node":"poopsky_poop_chill",
+	"title": "炙手可热",
+	"unfinished_icon": "textures/items/bucket_lava",
+	"finished_icon": "textures/items/bucket_lava",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:lava_bucket"
+
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a食用龙息辣椒后在混凝土厕所上拉屎以获取岩浆",
+	"is_hidden":false,
+	"finish_tip":true
+}

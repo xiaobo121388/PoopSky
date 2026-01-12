@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_pointed_dripstone",
+	"parent_node":"poopsky_poop_sapling",
+	"title": "万能钥匙",
+	"unfinished_icon": "textures/blocks/pointed_dripstone_down_tip",
+	"finished_icon": "textures/blocks/pointed_dripstone_down_tip",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:pointed_dripstone"
+
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成出一个滴水石锥",
+	"is_hidden":false,
+	"finish_tip":true
+}

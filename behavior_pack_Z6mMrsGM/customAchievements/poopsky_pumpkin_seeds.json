@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_pumpkin",
+	"parent_node":"poopsky_maggots",
+	"title": "南瓜种子",
+	"unfinished_icon": "textures/items/seeds_pumpkin",
+	"finished_icon": "textures/items/seeds_pumpkin",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:pumpkin_seeds"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从蛆作物中获得南瓜种子",
+	"is_hidden":false,
+	"finish_tip":true
+}

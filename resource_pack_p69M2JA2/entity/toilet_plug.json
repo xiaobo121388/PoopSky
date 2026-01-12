@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "poopsky:toilet_plug",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/toilet_plug"
+      },
+      "geometry": {
+        "default": "geometry.toilet_plug"
+      },
+      "render_controllers": [
+        "controller.render.toilet_plug"
+      ],
+      "animations": {
+        "float": "animation.toilet_plug.float",
+        "smoke_controller": "controller.animation.toilet_plug.smoke",
+        "float_controller": "controller.animation.toilet_plug.float"
+      },
+      "scripts": {
+        "animate": [
+          "smoke_controller",
+          "float_controller"
+        ]
+      },
+      "sound_effects": {
+        "fly": "elytra.loop"
+      },
+      "particle_effects": {
+        "smoke": "poopsky:toilet_plug"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_sand",
+	"parent_node":"poopsky_lava",
+	"title": "二氧化硅",
+	"unfinished_icon": "textures/ui/sand",
+	"finished_icon": "textures/ui/sand",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:sand"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a在干粪便块上倒岩浆以获取沙子",
+	"is_hidden":false,
+	"finish_tip":true
+}

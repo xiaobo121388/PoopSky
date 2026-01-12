@@ -1,0 +1,12 @@
+{
+	"node_ID": "poopsky_neither",
+	"parent_node":"poopsky_lava",
+	"title": "地狱空荡荡",
+	"unfinished_icon": "textures/ui/neither_brick",
+	"finished_icon": "textures/ui/neither_brick",
+	"use_default_icon_background": true,
+	"goal_number":1,
+	"node_description":"§a深入下界",
+	"is_hidden":false,
+	"finish_tip":true
+}

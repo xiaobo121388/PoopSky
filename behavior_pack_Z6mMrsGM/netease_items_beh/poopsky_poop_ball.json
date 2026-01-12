@@ -1,0 +1,17 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:max_stack_size": 32,
+            "netease:projectile": "poopsky:poop_ball",
+            "netease:fuel": {
+                "duration": 10
+            }
+        },
+        "description": {
+            "identifier": "poopsky:poop_ball",
+            "category": "poopsky",
+            "custom_item_type": "projectile_item"
+        }
+    }
+}

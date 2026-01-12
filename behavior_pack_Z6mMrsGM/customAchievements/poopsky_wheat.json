@@ -1,0 +1,19 @@
+{
+	"node_ID": "poopsky_wheat",
+	"parent_node":"poopsky_poop_ball",
+	"title": "饲料",
+	"unfinished_icon": "textures/items/wheat",
+	"finished_icon": "textures/items/wheat",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:wheat"
+
+			}
+	},
+	"goal_number":5,
+	"node_description":"§a建造一个小麦农场",
+	"is_hidden":false,
+	"finish_tip":true
+}

@@ -1,0 +1,11 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "poopsky:poop_cake"
+        },
+        "description": {
+            "identifier": "poopsky:poop_cake"
+        }
+    }
+}

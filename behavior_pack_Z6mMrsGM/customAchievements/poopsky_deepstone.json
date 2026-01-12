@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_deepstone",
+	"parent_node":"poopsky_lava",
+	"title": "故作深沉",
+	"unfinished_icon": "textures/ui/deepslate",
+	"finished_icon": "textures/ui/deepslate",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:deepslate"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a使用浓稠的药水将石头转化为深板岩",
+	"is_hidden":false,
+	"finish_tip":true
+}

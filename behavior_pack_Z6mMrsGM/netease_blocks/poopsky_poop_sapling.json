@@ -1,0 +1,60 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "netease:render_layer": {
+                "value": "alpha"
+            },
+            "netease:aabb": {
+                "collision": {
+                    "min": [
+                        0.1,
+                        0.0,
+                        0.1
+                    ],
+                    "max": [
+                        0.9,
+                        0.9,
+                        0.9
+                    ]
+                },
+                "clip": {
+                    "min": [
+                        0.1,
+                        0.0,
+                        0.1
+                    ],
+                    "max": [
+                        0.9,
+                        0.9,
+                        0.9
+                    ]
+                }
+            },
+            "netease:random_tick": {
+                "enable": true,
+                "tick_to_script": true
+            },
+            "netease:solid": {
+                "value": false
+            },
+            "netease:may_place_on":{
+                "block":["poopsky:poop_block","poopsky:poop_block_2","poopsky:poop_block_3","minecraft:grass",
+                     "minecraft:grass_block","minecraft:dirt"]
+            },
+            "netease:redstone_property": {
+                "value": "break_on_push"
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            }
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:poop_sapling"
+        }
+    }
+}

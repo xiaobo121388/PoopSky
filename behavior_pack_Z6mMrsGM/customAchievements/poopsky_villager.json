@@ -1,0 +1,13 @@
+{
+	"node_ID": "poopsky_villager",
+	"parent_node":"poopsky_pumpkin",
+	"title": "女娃造人",
+	"unfinished_icon": "textures/ui/pumpkin",
+	"finished_icon": "textures/ui/pumpkin",
+	"use_default_icon_background": true,
+	"goal_number": 1,
+
+	"node_description":"§a使用雕刻南瓜放置在粪便块上来制作村民",
+	"is_hidden":false,
+	"finish_tip":true
+}

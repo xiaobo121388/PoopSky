@@ -1,0 +1,369 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_data": {
+        "poop_log_side": {
+            "textures": "textures/blocks/poop_log"
+        },
+        "poop_log_top": {
+            "textures": "textures/blocks/poop_log_top"
+        },
+        "poopsky:bamboo_sapling_1": {
+            "textures": "textures/blocks/bamboo_sapling"
+        },
+        "poopsky:bamboo_stem_1": {
+            "textures": "textures/blocks/bamboo_stem"
+        },
+        "poopsky:bamboo_stem_leaf_1": {
+            "textures": "textures/blocks/bamboo_stem"
+        },
+        "poopsky:bamboo_stem_leaf_2": {
+            "textures": "textures/blocks/bamboo_leaf"
+        },
+        "poopsky:bamboo_stem_small_leaf_1": {
+            "textures": "textures/blocks/bamboo_stem"
+        },
+        "poopsky:bamboo_stem_small_leaf_2": {
+            "textures": "textures/blocks/bamboo_small_leaf"
+        },
+        "poopsky:cobblestone": {
+            "textures": "textures/blocks/cobblestone"
+        },
+        "poopsky:cobblestone_mossy": {
+            "textures": "textures/blocks/cobblestone_mossy"
+        },
+        "poopsky:compooper1_1": {
+            "textures": "textures/blocks/compooper_top"
+        },
+        "poopsky:compooper1_2": {
+            "textures": "textures/blocks/compooper_side"
+        },
+        "poopsky:compooper1_3": {
+            "textures": "textures/blocks/compooper_bottom"
+        },
+        "poopsky:compooper1_4": {
+            "textures": "textures/blocks/compooper_compost"
+        },
+        "poopsky:compooper2_1": {
+            "textures": "textures/blocks/compooper_top"
+        },
+        "poopsky:compooper2_2": {
+            "textures": "textures/blocks/compooper_side"
+        },
+        "poopsky:compooper2_3": {
+            "textures": "textures/blocks/compooper_bottom"
+        },
+        "poopsky:compooper2_4": {
+            "textures": "textures/blocks/compooper_compost"
+        },
+        "poopsky:compooper3_1": {
+            "textures": "textures/blocks/compooper_top"
+        },
+        "poopsky:compooper3_2": {
+            "textures": "textures/blocks/compooper_side"
+        },
+        "poopsky:compooper3_3": {
+            "textures": "textures/blocks/compooper_bottom"
+        },
+        "poopsky:compooper3_4": {
+            "textures": "textures/blocks/compooper_compost"
+        },
+        "poopsky:compooper4_1": {
+            "textures": "textures/blocks/compooper_top"
+        },
+        "poopsky:compooper4_2": {
+            "textures": "textures/blocks/compooper_side"
+        },
+        "poopsky:compooper4_3": {
+            "textures": "textures/blocks/compooper_bottom"
+        },
+        "poopsky:compooper4_4": {
+            "textures": "textures/blocks/compooper_compost"
+        },
+        "poopsky:compooper5_1": {
+            "textures": "textures/blocks/compooper_top"
+        },
+        "poopsky:compooper5_2": {
+            "textures": "textures/blocks/compooper_side"
+        },
+        "poopsky:compooper5_3": {
+            "textures": "textures/blocks/compooper_bottom"
+        },
+        "poopsky:compooper5_4": {
+            "textures": "textures/blocks/compooper_ready"
+        },
+        "poopsky:custom_dirt": {
+            "textures": "textures/blocks/custom_dirt"
+        },
+        "poopsky:dried_poop_block": {
+            "textures": "textures/blocks/dried_poop_block"
+        },
+        "poopsky:height_4_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:maggots_stage0_1": {
+            "textures": "textures/blocks/maggots_stage0"
+        },
+        "poopsky:maggots_stage1_1": {
+            "textures": "textures/blocks/maggots_stage1"
+        },
+        "poopsky:maggots_stage2_1": {
+            "textures": "textures/blocks/maggots_stage2"
+        },
+        "poopsky:maggots_stage3_1": {
+            "textures": "textures/blocks/maggots_stage3"
+        },
+        "poopsky:maggots_stage4_1": {
+            "textures": "textures/blocks/maggots_stage4"
+        },
+        "poopsky:maggots_stage5_1": {
+            "textures": "textures/blocks/maggots_stage5"
+        },
+        "poopsky:maggots_stage6_1": {
+            "textures": "textures/blocks/maggots_stage6"
+        },
+        "poopsky:maggots_stage7_1": {
+            "textures": "textures/blocks/maggots_stage7"
+        },
+        "poopsky:planks_acacia": {
+            "textures": "textures/blocks/planks_acacia"
+        },
+        "poopsky:planks_bamboo": {
+            "textures": "textures/blocks/bamboo_planks"
+        },
+        "poopsky:planks_big_oak": {
+            "textures": "textures/blocks/planks_big_oak"
+        },
+        "poopsky:planks_birch": {
+            "textures": "textures/blocks/planks_birch"
+        },
+        "poopsky:planks_cherry": {
+            "textures": "textures/blocks/cherry_planks"
+        },
+        "poopsky:planks_crimson": {
+            "textures": "textures/blocks/huge_fungus/crimson_planks"
+        },
+        "poopsky:planks_jungle": {
+            "textures": "textures/blocks/planks_jungle"
+        },
+        "poopsky:planks_mangrove": {
+            "textures": "textures/blocks/mangrove_planks"
+        },
+        "poopsky:planks_oak": {
+            "textures": "textures/blocks/planks_oak"
+        },
+        "poopsky:planks_spruce": {
+            "textures": "textures/blocks/planks_spruce"
+        },
+        "poopsky:planks_warped": {
+            "textures": "textures/blocks/huge_fungus/warped_planks"
+        },
+        "poopsky:poop_block": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_block_2": {
+            "textures": "textures/blocks/poop_block_liquids"
+        },
+        "poopsky:poop_block_3": {
+            "textures": "textures/blocks/poop_block_maggots"
+        },
+        "poopsky:poop_block_height_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_block_heiight": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_cake_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_1_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_1_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_1_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_1_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_cake_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_2_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_2_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_2_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_2_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_cake_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_3_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_3_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_3_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_3_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_cake_4_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_4_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_4_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_4_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_cake_5_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_5_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_5_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_5_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_cake_6_1": {
+            "textures": "textures/blocks/poop_cake_bottom"
+        },
+        "poopsky:poop_cake_6_2": {
+            "textures": "textures/blocks/poop_cake_top"
+        },
+        "poopsky:poop_cake_6_3": {
+            "textures": "textures/blocks/poop_cake_side"
+        },
+        "poopsky:poop_cake_6_4": {
+            "textures": "textures/blocks/poop_cake_inner"
+        },
+        "poopsky:poop_height2_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height2_1_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height3bbmodel_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height5_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height6_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height6_1_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_height7_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:poop_leave": {
+            "textures": "textures/blocks/poop_leaves"
+        },
+        "poopsky:poop_leave_gold": {
+            "textures": "textures/blocks/poop_leaves_gold"
+        },
+        "poopsky:poop_leave_iron": {
+            "textures": "textures/blocks/poop_leaves_iron"
+        },
+        "poopsky:poop_liqud": {
+            "textures": "textures/blocks/poop_liqud"
+        },
+        "poopsky:poop_liquid": {
+            "textures": "textures/blocks/poop_liquid"
+        },
+        "poopsky:poop_liquid_lava": {
+            "textures": "textures/blocks/lava_flow"
+        },
+        "poopsky:poop_sapling_1": {
+            "textures": "textures/blocks/poop_sapling"
+        },
+        "poopsky:poop_stool_1": {
+            "textures": "textures/blocks/poop_block"
+        },
+        "poopsky:smooth_stone": {
+            "textures": "textures/blocks/stone_slab_top"
+        },
+        "poopsky:still_water_grey": {
+            "textures": "textures/blocks/water_still"
+        },
+        "poopsky:stone": {
+            "textures": "textures/blocks/stone"
+        },
+        "poopsky:stonebrick": {
+            "textures": "textures/blocks/stonebrick"
+        },
+        "poopsky:stonebrick_mossy": {
+            "textures": "textures/blocks/stonebrick_mossy"
+        },
+        "poopsky:toilet_black": {
+            "textures": "textures/blocks/concrete_black"
+        },
+        "poopsky:toilet_blue": {
+            "textures": "textures/blocks/concrete_blue"
+        },
+        "poopsky:toilet_brown": {
+            "textures": "textures/blocks/concrete_brown"
+        },
+        "poopsky:toilet_color": {
+            "textures": "textures/blocks/rainbow_concrete"
+        },
+        "poopsky:toilet_cyan": {
+            "textures": "textures/blocks/concrete_cyan"
+        },
+        "poopsky:toilet_gray": {
+            "textures": "textures/blocks/concrete_gray"
+        },
+        "poopsky:toilet_green": {
+            "textures": "textures/blocks/concrete_green"
+        },
+        "poopsky:toilet_light_blue": {
+            "textures": "textures/blocks/concrete_light_blue"
+        },
+        "poopsky:toilet_lime": {
+            "textures": "textures/blocks/concrete_lime"
+        },
+        "poopsky:toilet_magenta": {
+            "textures": "textures/blocks/concrete_magenta"
+        },
+        "poopsky:toilet_orange": {
+            "textures": "textures/blocks/concrete_orange"
+        },
+        "poopsky:toilet_pink": {
+            "textures": "textures/blocks/concrete_pink"
+        },
+        "poopsky:toilet_purple": {
+            "textures": "textures/blocks/concrete_purple"
+        },
+        "poopsky:toilet_red": {
+            "textures": "textures/blocks/concrete_red"
+        },
+        "poopsky:toilet_silver": {
+            "textures": "textures/blocks/concrete_silver"
+        },
+        "poopsky:toilet_white": {
+            "textures": "textures/blocks/concrete_white"
+        },
+        "poopsky:toilet_yellow": {
+            "textures": "textures/blocks/concrete_yellow"
+        }
+    },
+    "texture_name": "atlas.terrain"
+}

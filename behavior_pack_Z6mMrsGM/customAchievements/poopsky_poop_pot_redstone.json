@@ -1,0 +1,12 @@
+{
+	"node_ID": "poopsky_poop_pot_redstone",
+	"parent_node":"poopsky_poop_pot",
+	"title": "沼气动力",
+	"unfinished_icon": "textures/blocks/redstone_torch_on",
+	"finished_icon": "textures/blocks/redstone_torch_on",
+	"use_default_icon_background": true,
+	"goal_number":1,
+	"node_description":"§a在粪桶下方放置任意容器，并且塞入一些方块，给粪桶充能后会把容器内的方块放置的粪桶上方",
+	"is_hidden":false,
+	"finish_tip":true
+}

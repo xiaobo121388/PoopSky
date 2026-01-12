@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_gold_apple",
+	"parent_node":"poopsky_poop_gold",
+	"title": "灵丹妙药",
+	"unfinished_icon": "textures/items/apple_golden",
+	"finished_icon": "textures/items/apple_golden",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:golden_apple"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a合成一个金苹果",
+	"is_hidden":false,
+	"finish_tip":true
+}

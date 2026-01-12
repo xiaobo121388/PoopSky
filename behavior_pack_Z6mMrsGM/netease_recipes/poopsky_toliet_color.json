@@ -1,0 +1,38 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "poopsky:poopsky_toilet_color"
+        },
+        "key": {
+            "A": {
+                "data": 0,
+                "item": "poopsky:toilet_green"
+            },
+            "B": {
+                "data": 0,
+                "item": "poopsky:toilet_red"
+            },
+            "C": {
+                "data": 0,
+                "item": "poopsky:toilet_blue"
+            }
+        },
+        "pattern": [
+            "ABC"
+        ],
+        "result": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "poopsky:toilet_color"
+            }
+        ],
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": {
+            "context": "AlwaysUnlocked"
+        }
+    }
+}

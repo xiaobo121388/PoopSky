@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_poop_chill",
+	"parent_node":"poopsky_villager_emerald",
+	"title": "龙息辣椒",
+	"unfinished_icon": "textures/items/dragon_breath_chili",
+	"finished_icon": "textures/items/dragon_breath_chili",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:dragon_breath_chili"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从造粪者那里购买一个龙息辣椒并且吃下它",
+	"is_hidden":false,
+	"finish_tip":true
+}

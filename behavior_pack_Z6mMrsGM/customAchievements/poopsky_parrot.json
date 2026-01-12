@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_parrot",
+	"parent_node":"poopsky_maggots",
+	"title": "蛆生万物",
+	"unfinished_icon": "textures/items/carrot",
+	"finished_icon": "textures/items/carrot",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"minecraft:carrot"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从蛆作物中获得胡萝卜",
+	"is_hidden":false,
+	"finish_tip":true
+}

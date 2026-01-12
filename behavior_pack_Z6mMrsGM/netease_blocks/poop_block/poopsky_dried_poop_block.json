@@ -1,0 +1,32 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "netease:solid": {
+                "value": true
+            },
+            "minecraft:destroy_time":{
+                "value": 2
+            },
+            "netease:random_tick": {
+                "enable": true,
+                "tick_to_script": true
+            },
+            "netease:tier":{
+                "digger":"pickaxe",
+                "destroy_special":true,
+                "level":0
+
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/dried_poop_block.json"
+            }
+
+            
+        },
+        "description": {
+            "category": "poopsky",
+            "identifier": "poopsky:dried_poop_block"
+        }
+    }
+}

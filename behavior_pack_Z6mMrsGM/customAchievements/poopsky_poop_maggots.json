@@ -1,0 +1,18 @@
+{
+	"node_ID": "poopsky_maggots",
+	"parent_node":"poopsky_poop_sapling",
+	"title": "蛆！",
+	"unfinished_icon": "textures/items/maggots_seeds",
+	"finished_icon": "textures/items/maggots_seeds",
+	"use_default_icon_background": true,
+	"goal_details":{
+		"goal_type":"default_get",
+		"item_dict":{
+				"newItemName":"poopsky:maggots_seeds"
+			}
+	},
+	"goal_number":1,
+	"node_description":"§a从粪便树叶中获取姐并且在耕地上种下它",
+	"is_hidden":false,
+	"finish_tip":true
+}
